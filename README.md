@@ -14,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/chitransh1101/Leetcode/tree/master/0027-remove-element) |
+## Hash Table
+|  |
+| ------- |
+| [2729-check-if-the-number-is-fascinating](https://github.com/chitransh1101/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
+## Math
+|  |
+| ------- |
+| [2729-check-if-the-number-is-fascinating](https://github.com/chitransh1101/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 <!---LeetCode Topics End-->
