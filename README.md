@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/chitransh1101/Leetcode/tree/master/0027-remove-element) |
+| [0303-range-sum-query-immutable](https://github.com/chitransh1101/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [1929-concatenation-of-array](https://github.com/chitransh1101/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chitransh1101/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Simulation
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chitransh1101/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/chitransh1101/Leetcode/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/chitransh1101/Leetcode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
