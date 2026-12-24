@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/chitransh1101/Leetcode/tree/master/0263-ugly-number) |
 | [2469-convert-the-temperature](https://github.com/chitransh1101/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/chitransh1101/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 ## String
