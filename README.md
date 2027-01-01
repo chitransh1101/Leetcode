@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/chitransh1101/Leetcode/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/chitransh1101/Leetcode/tree/master/0066-plus-one) |
 | [0303-range-sum-query-immutable](https://github.com/chitransh1101/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0860-lemonade-change](https://github.com/chitransh1101/Leetcode/tree/master/0860-lemonade-change) |
 | [1929-concatenation-of-array](https://github.com/chitransh1101/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chitransh1101/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/chitransh1101/Leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/chitransh1101/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Greedy
+|  |
+| ------- |
+| [0860-lemonade-change](https://github.com/chitransh1101/Leetcode/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
